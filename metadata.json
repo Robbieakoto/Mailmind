@@ -1,0 +1,5 @@
+{
+  "name": "Mailmind",
+  "description": "A smart inbox assistant that highlights actionable emails, provides daily briefings, and auto-schedules tasks to your calendar.",
+  "requestFramePermissions": []
+}
